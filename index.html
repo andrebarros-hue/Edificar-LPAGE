@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Edificar Materiais para Construção e Engenharia | Palmas - TO</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ICONS (FontAwesome) -->
+    <script src="https://kit.fontawesome.com/a2d9d6a64f.js" crossorigin="anonymous"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fafafa;
+            color: #222;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(17, 17, 17, 0.96);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .logo-area {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            color: #ff6b00;
+            letter-spacing: 1px;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            color: #ccc;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: .3s;
+            cursor: pointer;
+        }
+
+        nav a:hover, nav a.active {
+            color: #ff6b00;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .btn-header {
+            background: #ff6b00;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        .btn-header:hover {
+            background: #e05e00;
+            transform: translateY(-2px);
+        }
+
+        /* SITE VIEWS MANAGEMENT */
+        .site-view {
+            display: none;
+            margin-top: 70px;
+            animation: fadeIn 0.5s ease-in-out forwards;
+        }
+
+        .site-view.active-view {
+            display: block;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 75vh;
+            background: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 8%;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            top: 0;
+            left: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 850px;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 52px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero-content h1 span {
+            color: #ff6b00;
+        }
+
+        .hero-content p {
+            font-size: 19px;
+            margin-bottom: 35px;
+            color: #e0e0e0;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: .3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #ff6b00;
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: #e05e00;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            border: 2px solid white;
+            background: transparent;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #111;
+            transform: translateY(-3px);
+        }
+
+        /* SECTIONS STYLING */
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: #111;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: #ff6b00;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: #666;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* FEATURES */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: .3s;
+            border: 1px solid #eee;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-color: #ff6b00;
+        }
+
+        .feature-card i {
+            font-size: 38px;
+            color: #ff6b00;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        /* CATALOGO DE PRODUTOS COMPLETO */
+        .products-showcase {
+            background: #fff;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            height: 240px;
+            background: #e9ecef;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .5s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .product-info {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-info h3 {
+            font-size: 19px;
+            margin-bottom: 8px;
+            color: #111;
+        }
+
+        .product-info p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .order-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .quantity-input {
+            width: 65px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .btn-order {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 11px 15px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            flex-grow: 1;
+            justify-content: center;
+            transition: 0.2s;
+        }
+
+        .btn-order:hover {
+            background: #1ebe57;
+            transform: translateY(-2px);
+        }
+
+        /* CATÁLOGO DE SERVIÇOS & ORÇAMENTOS */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            border-left: 5px solid #ff6b00;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+            border-top: 1px solid #f1f1f1;
+            border-right: 1px solid #f1f1f1;
+            border-bottom: 1px solid #f1f1f1;
+        }
+
+        .service-card i {
+            font-size: 32px;
+            color: #ff6b00;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* FORMULÁRIO FALE CONOSCO / SERVIÇOS */
+        .quote-container {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 50px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+        }
+
+        .quote-info-panel {
+            background: #111;
+            color: white;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .quote-info-panel h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #ff6b00;
+        }
+
+        .quote-info-panel p {
+            color: #ccc;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+
+        .contact-method i {
+            font-size: 22px;
+            color: #ff6b00;
+            width: 35px;
+        }
+
+        .quote-form-panel {
+            padding: 50px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: #ff6b00;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+        }
+
+        select.form-control {
+            color: #555;
+        }
+
+        .btn-submit {
+            background: #ff6b00;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #e05e00;
+        }
+
+        /* REFERENCIAS DE OBRAS (PORTFOLIO) */
+        .projects { background: #fff; }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 350px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .project-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.95) 20%, rgba(0,0,0,0.3) 70%, transparent);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            color: white;
+        }
+
+        .project-overlay span {
+            color: #ff6b00;
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .project-overlay h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .project-overlay p {
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        /* SOBRE NOS */
+        .about { background: #fdfdfd; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; border-top: 1px solid #eee; }
+        .about-image img { width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .about-content h2 { font-size: 38px; margin-bottom: 20px; }
+        .about-content p { margin-bottom: 20px; color: #555; }
+        .about-numbers { display: flex; gap: 40px; margin-top: 30px; }
+        .about-numbers h3 { font-size: 36px; color: #ff6b00; margin-bottom: 5px; }
+        .about-numbers span { font-size: 14px; color: #666; }
+
+        /* LOCALIZAÇÃO */
+        .location-section { background: #fff; border-top: 1px solid #eee; }
+        .map-container {
+            width: 100%;
+            height: 420px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+            margin-top: 30px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            padding: 60px 8% 30px 8%;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            color: #ff6b00;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .footer-links h4, .footer-contact h4 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul { list-style: none; }
+        .footer-links ul li { margin-bottom: 10px; }
+        .footer-links ul li a { color: #ccc; text-decoration: none; transition: 0.3s; cursor: pointer; }
+        .footer-links ul li a:hover { color: #ff6b00; padding-left: 5px; }
+        
+        .footer-contact p { color: #ccc; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+        .footer-contact p i { color: #ff6b00; }
+        .footer-bottom { border-top: 1px solid #222; padding-top: 20px; text-align: center; font-size: 14px; color: #666; }
+
+        /* FLOATING WHATSAPP BUTTON */
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 32px;
+            z-index: 999;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            transition: .3s;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.1) translateY(-5px);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media(max-width: 992px) {
+            .quote-container { grid-template-columns: 1fr; }
+            .about { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 40px; }
+        }
+
+        @media(max-width: 768px) {
+            nav, .header-buttons { display: none; }
+            section { padding: 60px 5%; }
+            .hero-content h1 { font-size: 32px; }
+            .form-grid { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <div class="logo-area" onclick="switchView('home')">
+            <div class="logo">EDIFICAR</div>
+            <div class="logo-sub">Construção & Engenharia</div>
+        </div>
+
+        <nav>
+            <a onclick="switchView('home')" id="nav-home" class="active">Início</a>
+            <a onclick="switchView('produtos')" id="nav-produtos">Materiais</a>
+            <a onclick="switchView('servicos')" id="nav-servicos">Serviços Técnicos</a>
+            <a onclick="switchView('home'); setTimeout(() => document.getElementById('obras').scrollIntoView(), 100)">Obras</a>
+            <a onclick="switchView('home'); setTimeout(() => document.getElementById('sobre').scrollIntoView(), 100)">Sobre Nós</a>
+            <a onclick="switchView('home'); setTimeout(() => document.getElementById('localizacao').scrollIntoView(), 100)">Localização</a>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="https://wa.me/556332142151" class="btn-header" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> (63) 3214-2151
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= ABAS / VISÕES DO SISTEMA ================= -->
+
+    <!-- VISTA 1: HOME INSTITUCIONAL -->
+    <div id="view-home" class="site-view active-view">
+        
+        <!-- HERO -->
+        <section class="hero">
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <h1>Infraestrutura Completa, <span>Do Alicerce ao Acabamento</span>.</h1>
+                <p>O maior estoque técnico e logístico de Palmas/TO. Adquira materiais normatizados online ou contrate nosso corpo corporativo de engenharia executiva.</p>
+                <div class="hero-buttons">
+                    <button onclick="switchView('produtos')" class="btn-primary"><i class="fa-solid fa-basket-shopping"></i> Comprar Materiais</button>
+                    <button onclick="switchView('servicos')" class="btn-secondary"><i class="fa-solid fa-calculator"></i> Catálogo de Serviços</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="features">
+            <div class="section-title">
+                <h2>Excelência Construtiva</h2>
+                <p>Garantia de procedência técnica para engenheiros, mestres de obras e reformas de alto padrão.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Logística Integrada</h3>
+                    <p>Frota própria pesada garantindo descarregamento ágil no cronograma exato da obra.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h3>Produtos Normatizados</h3>
+                    <p>Insumos testados e certificados que preenchem rigorosamente as exigências da ABNT.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <h3>Mão de Obra Homologada</h3>
+                    <p>Corpo de engenharia e técnicos prontos para atuar diretamente no seu projeto civil.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFERENCIAS DE OBRAS FEITAS -->
+        <section class="projects" id="obras">
+            <div class="section-title">
+                <h2>Referências de Obras em Palmas</h2>
+                <p>Projetos e estruturas reais consolidadas com o fornecimento técnico e execução da Edificar.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=600&auto=format&fit=crop" alt="Prédio Comercial Horizon">
+                    <div class="project-overlay">
+                        <span>Orla de Palmas / TO</span>
+                        <h3>Edifício Corporativo Horizon</h3>
+                        <p>Fornecimento integral do cimento estrutural, malhas de aço CA-50, drywall acartonado e fechaduras de alta segurança.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600&auto=format&fit=crop" alt="Residência Premium Alphaville">
+                    <div class="project-overlay">
+                        <span>Alphaville Palmas</span>
+                        <h3>Residência Unifamiliar Premium</h3>
+                        <p>Consultoria e fornecimento focado em acabamentos finos, porcelanatos retificados, argamassas AC-III e revestimentos texturizados.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?q=80&w=600&auto=format&fit=crop" alt="Galpão Industrial">
+                    <div class="project-overlay">
+                        <span>Distrito Industrial / Palmas</span>
+                        <h3>Complexo Logístico Industrial</h3>
+                        <p>Execução de piso usinado de alta resistência à compressão, aplicação de impermeabilizantes e cabeamento elétrico industrial trifásico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE NOS -->
+        <section class="about" id="sobre">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=600&auto=format&fit=crop" alt="Engenharia Civil">
+            </div>
+            <div class="about-content">
+                <h2>Bases fortes erguidas no coração de Tocantins</h2>
+                <p>A Edificar consolidou sua marca no mercado tocantinense atuando no fornecimento de soluções estruturais completas para engenharia civil, do cimento ao acabamento fino.</p>
+                <p>Nossa missão é eliminar gargalos operacionais no canteiro de obras, unindo produtos de marcas líderes mundiais a uma assessoria técnica dedicada.</p>
+                <div class="about-numbers">
+                    <div><h3>28+</h3><span>Anos de Tradição</span></div>
+                    <div><h3>10k+</h3><span>Obras Abastecidas</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO -->
+        <section class="location-section" id="localizacao">
+            <div class="section-title">
+                <h2>Nossa Estrutura Logística</h2>
+                <p>Visite nosso centro de distribuição ou retire seus insumos diretamente com nossa equipe de pátio.</p>
+                <p style="margin-top: 10px;"><i class="fa-solid fa-location-dot" style="color: #ff6b00;"></i> Q. 706 Sul Alameda 8, 72 - Lo, 19 - Arse, Palmas - TO</p>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.2104574921603!2d-48.3377777!3d-10.2033333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x933b2a26bc2ffc63%3A0x7c731e5f8f8fd3ee!2sArse%2072%20Alameda%208%2C%2072%20-%20Plano%20Diretor%20Sul%2C%20Palmas%20-%20TO!5e0!3m2!1spt-BR!2sbr!4v1710000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- VISTA 2: CATALOGO DE PRODUTOS COMPLETO -->
+    <div id="view-produtos" class="site-view">
+        <section class="products-showcase">
+            <div class="section-title">
+                <h2>Catálogo Real de <span>Materiais de Construção</span></h2>
+                <p>Selecione o quantitativo desejado de materiais básicos ou de acabamento. O sistema gera seu pedido direto para expedição via WhatsApp.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Produto 1: Cimento -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://i.im.ge/QMwNosc/image.png" alt="Saco de Cimento">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Cimento Ouro Branco CP-II - 50kg</h3>
+                            <p>Insumo estrutural com excelente tempo de cura. Indicado para pilares, lajes, fundações e rebocos finos.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-cimento">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Cimento CP-II 50kg', 'prod-cimento')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2: Pregos -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://i.im.ge/QMwNXyL/image.png" alt="Pregos de aço">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Pregos de Aço com Cabeça 18x27 (kg)</h3>
+                            <p>Metalurgia de alta resistência e fixação rigorosa. Ideal para fôrmas de madeira, caixarias e escoramentos estruturais.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-pregos">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Pregos de Aço 18x27 (kg)', 'prod-pregos')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3: Fechaduras -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://i.im.ge/QMwNlzG/image.png" alt="Fechadura Stam">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Fechadura Stam Premium Cromada</h3>
+                            <p>Alta performance mecânica para tráfego intenso. Máquina reforçada em aço contra corrosão e desgaste.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-fechadura">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Fechadura Stam Premium', 'prod-fechadura')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4: Tijolos -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://i.im.ge/QMwNuOx/image.png" alt="Tijolos cerâmicos">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Tijolo Cerâmico 8 Furos (Milheiro)</h3>
+                            <p>Excelente uniformidade dimensional e queima controlada. Alta resistência para alvenarias de vedação.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-tijolo">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Tijolo Cerâmico 8 Furos (Milheiro)', 'prod-tijolo')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5: Hidráulica -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://i.im.ge/QMwNShS/image.png" alt="Tubulação PVC Tigre">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Tubo PVC de Esgoto 100mm Tigre (6m)</h3>
+                            <p>Condução estanque e segura de efluentes residenciais e industriais. Junta elástica integrada.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-tubo">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Tubo PVC Tigre 100mm (Barra)', 'prod-tubo')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 6: Tintas -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=500&auto=format&fit=crop" alt="Lata de Tinta Premium">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Tinta Suvinil Fosco Premium - 18L</h3>
+                            <p>Super cobertura, alta lavabilidade e sem odor. O melhor acabamento estético para paredes internas e externas.</p>
+                        </div>
+                        <div class="order-control">
+                            <input type="number" value="1" min="1" class="quantity-input" id="prod-tinta">
+                            <button class="btn-order" onclick="triggerWhatsAppOrder('Tinta Suvinil Premium 18L', 'prod-tinta')">
+                                <i class="fa-brands fa-whatsapp"></i> Pedir Item
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- VISTA 3: SERVIÇOS TÉCNICOS & FORMULÁRIO DE ORÇAMENTO -->
+    <div id="view-servicos" class="site-view">
+        <section class="services-showcase">
+            <div class="section-title">
+                <h2>Divisão de Engenharia e <span>Serviços Especializados</span></h2>
+                <p>Mais do que fornecer insumos físicos, oferecemos corpo operacional capacitado para executar as etapas mais críticas da sua obra.</p>
+            </div>
+
+            <!-- GRADE DE SERVIÇOS TÉCNICOS -->
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-calculator"></i>
+                    <h3>Cálculo Quantitativo e Cubagem</h3>
+                    <p>Análise detalhada de projetos arquitetônicos e estruturais. Calculamos o volume exato de concreto, aço e argamassa colante para eliminar desperdício de insumos no canteiro.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                    <h3>Execução de Acabamentos Finos</h3>
+                    <p>Mão de obra homologada para assentamento de porcelanatos retificados de grande formato, aplicação de revestimentos 3D, gesso acartonado (drywall) e pinturas texturizadas premium.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-wire-group"></i>
+                    <h3>Infraestrutura Hidráulica e Elétrica</h3>
+                    <p>Montagem técnica de quadros de distribuição de carga, passagens de fiação normatizada, prumadas de esgoto e instalações de caixas d'água de grande porte.</p>
+                </div>
+            </div>
+
+            <!-- CENTRAL DE ORÇAMENTO E FALE CONOSCO -->
+            <div class="quote-container" id="formulario-contato">
+                <div class="quote-info-panel">
+                    <h3>Retorno Técnico Ágil</h3>
+                    <p>Nosso setor de orçamentistas analisa seu memorial descritivo ou lista de serviços e envia a proposta comercial estruturada em até 2 horas úteis.</p>
+                    
+                    <div class="contact-method">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <strong>Central Telefônica</strong>
+                            <p>(63) 3214-2151</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <strong>E-mail Corporativo</strong>
+                            <p>comercial@edificarpalmas.com.br</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <strong>Expediente de Pátio</strong>
+                            <p>Segunda a Sexta: 07h às 18h<br>Sábados: 07h às 12h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FORMULÁRIO DE CAPTAÇÃO FORMAL -->
+                <div class="quote-form-panel">
+                    <form onsubmit="handleFormSubmission(event)">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="form-name">Nome do Responsável / Razão Social</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="Ex: Engenheiro Marcos Silva" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">WhatsApp de Contato</label>
+                                <input type="tel" id="form-phone" class="form-control" placeholder="(63) 99999-0000" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="form-service">Selecione o Escopo do Serviço</label>
+                                <select id="form-service" class="form-control">
+                                    <option value="Cálculo de Insumos e Cubagem">Cálculo de Insumos e Cubagem de Projetos</option>
+                                    <option value="Execução de Acabamentos e Gesso">Execução de Acabamentos e Gesso/Drywall</option>
+                                    <option value="Instalações de Infraestrutura Tecnica">Instalações de Infraestrutura (Elétrica/Hidráulica)</option>
+                                    <option value="Outras Consultorias de Engenharia">Outras Consultorias Técnicas</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="form-desc">Memorial de Necessidades / Mensagem Corporativa</label>
+                                <textarea id="form-desc" class="form-control" rows="5" placeholder="Descreva os dados da obra, metragem quadrada total ou insumos necessários para execução técnica..." required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-submit" style="margin-top: 15px;">Enviar Solicitação Formal de Serviço</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= FOOTER INSTITUCIONAL ================= -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>EDIFICAR</h3>
+                <p>Solidez e conformidade técnica do alicerce ao acabamento. O parceiro logístico ideal da sua engenharia civil.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Acesso Rápido</h4>
+                <ul>
+                    <li><a onclick="switchView('home')">Início Institucional</a></li>
+                    <li><a onclick="switchView('produtos')">Catálogo de Materiais</a></li>
+                    <li><a onclick="switchView('servicos')">Serviços & Orçamentos</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Divisão Palmas</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Q. 706 Sul Alameda 8, 72, Palmas-TO</p>
+                <p><i class="fa-solid fa-phone"></i> (63) 3214-2151</p>
+                <p><i class="fa-solid fa-envelope"></i> comercial@edificarpalmas.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Edificar Materiais para Construção. Todos os direitos reservados. Palmas - Tocantins.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP CENTRAL -->
+    <a href="https://wa.me/556332142151" class="whatsapp" target="_blank" title="Fale com nosso Plantão Comercial">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ================= SISTEMA LOGÍSTICO JAVASCRIPT ================= -->
+    <script>
+        /**
+         * Gerenciador de Abas Dinâmicas (Módulos)
+         * Altera as telas sem recarregar o site, garantindo performance total.
+         */
+        function switchView(viewId) {
+            // Remove classe ativa de todas as telas
+            document.querySelectorAll('.site-view').forEach(view => {
+                view.classList.remove('active-view');
+            });
+            
+            // Remove o status ativo dos links da Nav
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Ativa a tela escolhida
+            const targetView = document.getElementById('view-' + viewId);
+            if(targetView) {
+                targetView.classList.add('active-view');
+            }
+
+            // Marca o link da nav como ativo
+            const targetNavLink = document.getElementById('nav-' + viewId);
+            if(targetNavLink) {
+                targetNavLink.classList.add('active');
+            }
+
+            // Reseta o scroll para o topo da página para dar a sensação de nova aba
+            window.scrollTo(0, 0);
+        }
+
+        /**
+         * Sistema Automático de Pedidos via Catálogo de Materiais
+         */
+        function triggerWhatsAppOrder(productName, inputElementId) {
+            const quantity = document.getElementById(inputElementId).value;
+            if (quantity < 1) {
+                alert("Por favor, selecione uma quantidade válida (mínimo 1).");
+                return;
+            }
+            
+            const messageText = `Olá, Edificar! Gostaria de formalizar uma solicitação de reserva de estoque para o seguinte material:\n\n` +
+                                `• Produto: ${productName}\n` +
+                                `• Quantidade: ${quantity} unidade(s)\n\n` +
+                                `Por favor, confirmem a disponibilidade do lote para faturamento e entrega em Palmas.`;
+                                
+            const encodedMessage = encodeURIComponent(messageText);
+            const whatsappUrl = `https://wa.me/556332142151?text=${encodedMessage}`;
+            
+            // Abre o pedido direto em uma nova aba segura do WhatsApp comercial
+            window.open(whatsappUrl, '_blank');
+        }
+
+        /**
+         * Processamento Formal do Formulário de Serviços / Fale Conosco
+         */
+        function handleFormSubmission(event) {
+            event.preventDefault(); // Impede o reload do formulário
+            
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+            const description = document.getElementById('form-desc').value;
+
+            // Alerta formal simulando persistência de dados em ambiente de produção
+            alert(`Obrigado, ${name}!\n\nSua solicitação para o escopo de "${service}" foi interceptada pelo nosso sistema de engenharia. Um técnico entrará em contato pelo número ${phone} em até 2 horas comerciais.`);
+            
+            // Opcional: Redirecionamento estratégico para o WhatsApp para fechamento imediato do serviço
+            const serviceMessage = `Olá Setor de Engenharia Edificar!\n` +
+                                   `Meu nome é ${name} e acabo de preencher o formulário do site institucional para requisição de serviços:\n\n` +
+                                   `• Serviço: ${service}\n` +
+                                   `• Detalhes da obra: ${description}`;
+            
+            window.open(`https://wa.me/556332142151?text=${encodeURIComponent(serviceMessage)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
